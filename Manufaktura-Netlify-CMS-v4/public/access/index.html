@@ -1,0 +1,8 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Logowanie · Manufaktura Ortodoncji</title><link rel="stylesheet" href="/style.css">
+<style>.panel{max-width:480px;padding-block:9vh}.panel input{display:block;width:100%;padding:.75rem;border-radius:.65rem;border:1px solid #799e97}.panel button{width:100%}.panel .secondary{background:transparent;color:var(--deep);text-decoration:underline;margin:0}.panel h1{font-size:2rem;margin:.5rem 0}#note{overflow-wrap:anywhere}</style>
+<main class="wrap panel"><div class="ui-language"><label for="uiLang">Język panelu</label><select id="uiLang"><option value="pl">Polski</option><option value="it">Italiano</option><option value="en">English</option></select></div><a class="brand" href="/"><span class="seal"><img src="/assets/logo-header.png" alt=""></span>Manufaktura Ortodoncji</a>
+<form id="account"><h1>Panel pracowni</h1><p id="note" role="status">Zaloguj się, aby zarządzać zdjęciami.</p>
+<label id="mail">Adres e-mail<input id="email" type="email" autocomplete="email" required></label>
+<label id="pass">Hasło<input id="password" type="password" autocomplete="current-password" required></label>
+<button id="submit" disabled>Zaloguj się</button><button type="button" class="secondary" id="reset">Nie pamiętam hasła</button><button type="button" class="secondary" id="leave" hidden>Wyloguj się</button></form>
+<a href="/">Wróć na stronę główną</a></main><script src="/ui.js"></script><script type="module" src="/identity.js"></script></html>

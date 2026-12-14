@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"@netlify/blobs":"^11.1.13","@netlify/identity":"^2.0.1","esbuild":"^0.28.2"}}

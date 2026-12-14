@@ -1,0 +1,48 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Panel · Manufaktura Ortodoncji</title><link rel="stylesheet" href="/style.css">
+<main class="wrap panel cms"><div class="ui-language"><label for="uiLang">Język panelu i podglądu</label><select id="uiLang"><option value="pl">Polski</option><option value="it">Italiano</option><option value="en">English</option></select></div><a href="/">Manufaktura Ortodoncji</a> · <a href="/gallery/">Galeria</a> · <a target="_top" href="/access/?logout">Wyloguj</a>
+<div class="dash"><div><h1>Panel pracowni</h1><p id="summary">Wczytywanie…</p></div><a href="/" target="_blank" rel="noopener">Otwórz stronę</a></div>
+<nav hidden class="tabs" aria-label="Panel"><button data-tab="editor">Edytuj stronę</button><button data-tab="photos">Galeria i social media</button><button data-tab="layout">Dostosuj galerię</button><button data-tab="versions">Historia</button><button data-tab="people" id="peopleTab" hidden>Użytkownicy</button></nav>
+<div role="status" id="status"></div>
+<section hidden id="editor" class="view">
+<div class="commands"><strong id="activeLang"></strong><span id="changes"></span><button id="savePage" disabled>Opublikuj zmiany</button></div>
+<div class="editing"><div><p>Kliknij tekst w podglądzie, aby go zmienić. Zmiany zobaczysz przed publikacją.</p><iframe title="Podgląd strony" id="preview"></iframe></div>
+<div id="fields"></div></div></section>
+<section class="view" id="versions" hidden><h2>Historia zmian</h2><p>Przywrócenie obejmuje teksty we wszystkich językach, usługi i kolejność zdjęć. Nie odzyskasz usuniętych plików. Zachowujemy 10 poprzednich wersji.</p><div id="history"></div></section>
+<section class="view" id="people" hidden><h2>Dostęp do panelu</h2>
+<p>Nowe osoby otrzymają zaproszenie e-mailem. Aktywne konta uzyskają dostęp od razu.</p>
+<form id="staff"><label>Adres e-mail<input id="address" type="email" required maxlength="254" autocomplete="off"></label>
+<label>Poziom dostępu<select id="level"><option value="upload">Tylko dodawanie zdjęć</option><option value="gallery">Zarządzanie galerią</option><option value="editor">Redaktor</option></select></label>
+<button>Zaproś lub przyznaj dostęp</button></form>
+<p>Redaktor może też zmieniać treści, przywracać wersje i publikować w mediach społecznościowych.</p>
+<p id="teamStatus" role="status"></p><div id="team"></div>
+</section>
+<section class="view" id="layout" hidden>
+<h2>Dostosuj galerię</h2>
+<p>Ustawienia dotyczą wszystkich języków. Oryginały zdjęć pozostają bez zmian.</p>
+<form id="appearance">
+<div class="arrange">
+<label>Zdjęcia w rzędzie na komputerze<select id="desktop"><option value="5">5 · Małe</option><option value="4">4 · Średnie</option><option value="3" selected>3 · Duże</option><option value="2">2 · Bardzo duże</option></select></label>
+<label>Zdjęcia w rzędzie na telefonie<select id="mobile"><option>1</option><option selected>2</option><option>3</option></select></label>
+<label>Format miniatur<select id="format"><option value="landscape">Prostokątny 4:3</option><option value="square">Kwadratowy 1:1</option><option value="original">Oryginalne proporcje</option></select></label>
+<label>Odstęp między zdjęciami<select id="gap"><option value="8">8 px</option><option value="16" selected>16 px</option><option value="24">24 px</option><option value="32">32 px</option></select></label>
+</div>
+<div class="tools"><strong>Podgląd</strong><button type="button" data-screen="desktop" aria-pressed="true">Komputer</button><button type="button" data-screen="mobile" aria-pressed="false">Telefon</button></div>
+<div id="sample" aria-hidden="true"></div>
+<div id="sampleNote" hidden>Puste pola pokazują układ po dodaniu kolejnych zdjęć.</div>
+<div class="tools"><button type="submit" id="applyLayout" disabled>Opublikuj wygląd galerii</button><button type="button" id="undoLayout">Cofnij zmiany</button></div>
+<p id="layoutMessage" role="status"></p>
+</form>
+</section>
+<section id="photos" class="view" hidden>
+<p>Opublikowane zdjęcia pojawią się tylko w galerii. Zdjęcie na stronie głównej się nie zmieni.</p>
+<form id="upload"><label><span class="pickLabel">Wybierz zdjęcia</span><input required multiple type="file" class="sr-only" id="pictures" accept="image/jpeg,image/png,image/webp"></label>
+<p id="fileCount"></p><div id="previews"></div>
+<label>Wspólny opis<textarea maxlength="200" rows="3" id="caption"></textarea></label>
+<strong>Galeria strony + opcjonalne kanały</strong>
+<div id="channels"></div>
+<p>Każde zdjęcie zostanie opublikowane osobno. Nie dodawaj danych pacjentów.</p>
+<label><input required type="checkbox"> Mam prawo opublikować te zdjęcia i opis w wybranych kanałach.</label>
+<button id="publish" disabled>Opublikuj w galerii</button></form>
+
+<h2>Dodane zdjęcia</h2><p>Nowe zdjęcia pojawiają się jako pierwsze. Zmiana kolejności jest zapisywana od razu.</p><div id="items"></div></section></main><script src="/ui.js"></script>
+<script type="module" src="/session.js"></script></html>
